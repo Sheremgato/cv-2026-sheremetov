@@ -1,0 +1,7 @@
+class,precision,recall,f1,support,model
+Birman,1.0,1.0,1.0,29,baseline
+Siamese,1.0,1.0,1.0,28,baseline
+newfoundland,1.0,1.0,1.0,29,baseline
+yorkshire_terrier,1.0,1.0,1.0,29,baseline
+macro,1.0,1.0,1.0,115,baseline
+accuracy,1.0,1.0,1.0,115,baseline
