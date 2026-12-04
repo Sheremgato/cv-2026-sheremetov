@@ -1,0 +1,22 @@
+{
+ "variant": 22,
+ "model": "yolo11n.pt",
+ "epochs": 40,
+ "imgsz": 640,
+ "seed": 2026,
+ "gpu": "Tesla T4",
+ "ultralytics": "8.3.253",
+ "torch": "2.14.1+cu130",
+ "split_sha256": "bb2df4c9c1317368135b1676ac148bc70f9e221330626eddc487fe87dfcb127f",
+ "split_url": "https://raw.githubusercontent.com/Sheremgato/cv-2026-sheremetov/main/lab03/results/split.csv",
+ "mAP50": 0.9735,
+ "mAP50_95": 0.808,
+ "ultralytics_precision": 0.9439,
+ "ultralytics_recall": 0.9333,
+ "AP50_95_per_class": {
+  "Birman": 0.8463,
+  "Siamese": 0.8381,
+  "newfoundland": 0.8338,
+  "yorkshire_terrier": 0.714
+ }
+}
